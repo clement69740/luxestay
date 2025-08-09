@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LuxeStay Conciergerie — Conciergerie locative de luxe</title>
+  <meta name="description" content="Conciergerie locative de luxe — Riviera vaudoise, Alpes suisses, Côte d’Azur. Gestion clé en main, standards 5★, revenus optimisés.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root { color-scheme: dark; }
+    .card { @apply rounded-2xl border border-white/10 bg-white/5 shadow; }
+    .btn { @apply inline-flex items-center justify-center rounded-2xl px-4 py-2 text-sm font-medium transition; }
+    .btn-primary { @apply bg-yellow-500 text-black hover:bg-yellow-400; }
+    .btn-outline { @apply border border-white/20 hover:bg-white/10; }
+    .input, .textarea { @apply w-full rounded-xl bg-white/5 border border-white/10 px-3 py-2 outline-none focus:ring-2 focus:ring-yellow-500; }
+    .badge { @apply inline-flex items-center rounded-full px-3 py-1 text-xs border; }
+  </style>
+  <script defer type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "LuxeStay Conciergerie",
+    "image": ["https://images.unsplash.com/photo-1529336953121-c9d6588ab3f0?q=80&w=1600&auto=format&fit=crop"],
+    "address": { "@type": "PostalAddress", "addressLocality": "Chardonne", "addressCountry": "CH" },
+    "telephone": "+41 00 000 00 00",
+    "url": "https://luxestay.example",
+    "openingHours": "Mo-Su 00:00-23:59"
+  }
+  </script>
+</head>
+<body class="bg-gradient-to-b from-black to-slate-900 text-slate-100 min-h-screen">
+  <!-- Navbar -->
+  <header class="sticky top-0 z-40 backdrop-blur bg-black/40 border-b border-white/10">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-2 font-semibold tracking-wide">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M7 8l5-5 5 5" stroke-width="2"/><path d="M7 8v8a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2V8" stroke-width="2"/></svg>
+        <span>LuxeStay Conciergerie</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-sm text-slate-300">
+        <a href="#owners" class="hover:text-white">Propriétaires</a>
+        <a href="#guests" class="hover:text-white">Voyageurs</a>
+        <a href="#destinations" class="hover:text-white">Destinations</a>
+        <a href="#process" class="hover:text-white">Process</a>
+        <a href="#contact" class="hover:text-white">Contact</a>
+      </nav>
+      <a href="#contact" class="btn btn-primary rounded-2xl">Demander un audit</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="relative overflow-hidden">
+    <div class="absolute inset-0 -z-10 opacity-30" aria-hidden="true">
+      <div class="absolute -top-24 -right-24 w-96 h-96 bg-yellow-500/20 rounded-full blur-3xl"></div>
+      <div class="absolute -bottom-24 -left-24 w-96 h-96 bg-yellow-500/10 rounded-full blur-3xl"></div>
+    </div>
+    <div class="max-w-6xl mx-auto px-4 py-20 md:py-28 grid md:grid-cols-2 gap-10 items-center">
+      <div class="space-y-6">
+        <h1 class="text-4xl md:text-5xl font-bold leading-tight">Conciergerie locative de luxe</h1>
+        <p class="text-lg text-slate-300">Gestion clé en main de résidences haut de gamme : revenus optimisés, standards 5★, expérience sur‑mesure.</p>
+        <div class="flex gap-3">
+          <a href="#owners" class="btn btn-primary rounded-2xl">Solutions propriétaires</a>
+          <a href="#guests" class="btn btn-outline rounded-2xl">Services voyageurs</a>
+        </div>
+        <ul class="flex flex-wrap gap-4 pt-2 text-sm text-slate-300">
+          <li class="flex items-center gap-2">24/7</li>
+          <li class="flex items-center gap-2">Standards hôteliers</li>
+          <li class="flex items-center gap-2">Optimisation revenus</li>
+          <li class="flex items-center gap-2">Zéro stress</li>
+        </ul>
+      </div>
+
+      <div class="relative">
+        <div class="card overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1505691938895-1758d7feb511?q=80&w=1600&auto=format&fit=crop" alt="Villa de luxe vue mer" class="w-full h-72 md:h-96 object-cover">
+        </div>
+        <div class="absolute -bottom-6 -right-6 bg-black/70 border border-white/10 backdrop-blur rounded-2xl shadow p-3 flex items-center gap-2 text-sm">
+          <span>Process qualité 5★</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Owners -->
+  <section id="owners" class="max-w-6xl mx-auto px-4 py-16 md:py-20">
+    <div class="text-center mb-10">
+      <h2 class="text-3xl md:text-4xl font-bold">Solutions propriétaires</h2>
+      <p class="text-slate-300 mt-2">De l’annonce au check‑out, nous pilotons l’intégralité de la location saisonnière.</p>
+    </div>
+    <div class="grid md:grid-cols-2 gap-6">
+      <div class="card p-4">
+        <h3 class="text-xl font-semibold mb-1">Gestion complète 24/7</h3>
+        <p class="text-slate-300">Annonce, pricing dynamique, accueil, assistance et coordination technique.</p>
+      </div>
+      <div class="card p-4">
+        <h3 class="text-xl font-semibold mb-1">Mise en scène & photo 5★</h3>
+        <p class="text-slate-300">Home staging, photos pro, rédaction premium multilingue.</p>
+      </div>
+      <div class="card p-4">
+        <h3 class="text-xl font-semibold mb-1">Optimisation revenus</h3>
+        <p class="text-slate-300">Yield management, minimum stay, calendrier, reporting mensuel.</p>
+      </div>
+      <div class="card p-4">
+        <h3 class="text-xl font-semibold mb-1">Conformité & assurance</h3>
+        <p class="text-slate-300">Contrats, dépôt de garantie, état des lieux numérique, check‑out sécurisé.</p>
+      </div>
+    </div>
+    <div class="mt-8 flex flex-wrap justify-center gap-3">
+      <span class="badge border-white/20">Sans engagement</span>
+      <span class="badge border-white/20">Reporting mensuel</span>
+      <span class="badge border-white/20">Multiplateformes (Airbnb, Booking, VRBO)</span>
+    </div>
+  </section>
+
+  <!-- Guests -->
+  <section id="guests" class="max-w-6xl mx-auto px-4 py-16 md:py-20">
+    <div class="text-center mb-10">
+      <h2 class="text-3xl md:text-4xl font-bold">Services voyageurs</h2>
+      <p class="text-slate-300 mt-2">Un séjour sans friction, avec un concierge dédié.</p>
+    </div>
+    <div class="grid md:grid-cols-2 gap-6">
+      <div class="card p-4"><h3 class="text-xl font-semibold mb-1">Concierge privé</h3><p class="text-slate-300">Transferts, chef à domicile, réservations, expériences sur‑mesure.</p></div>
+      <div class="card p-4"><h3 class="text-xl font-semibold mb-1">Housekeeping hôtelier</h3><p class="text-slate-300">Linge haut de gamme, amenities, contrôle qualité.</p></div>
+      <div class="card p-4"><h3 class="text-xl font-semibold mb-1">Check‑in flexible</h3><p class="text-slate-300">Accueil VIP, guide digital, support instantané.</p></div>
+      <div class="card p-4"><h3 class="text-xl font-semibold mb-1">Standards luxe</h3><p class="text-slate-300">Process certifiés, notation invités, charte de service.</p></div>
+    </div>
+  </section>
+
+  <!-- Destinations -->
+  <section id="destinations" class="max-w-6xl mx-auto px-4 py-16 md:py-20">
+    <div class="text-center mb-10">
+      <h2 class="text-3xl md:text-4xl font-bold">Destinations</h2>
+      <p class="text-slate-300 mt-2">Entre Lac Léman, Alpes suisses et Méditerranée.</p>
+    </div>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="card overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?q=80&w=1600&auto=format&fit=crop" alt="Riviera vaudoise" class="w-full h-52 object-cover">
+        <div class="p-4">
+          <div class="font-semibold text-lg">Riviera vaudoise</div>
+          <div class="text-slate-300 text-sm">Vevey • Montreux • Chardonne – Au bord du Léman.</div>
+        </div>
+      </div>
+      <div class="card overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1482192505345-5655af888cc4?q=80&w=1600&auto=format&fit=crop" alt="Alpes suisses" class="w-full h-52 object-cover">
+        <div class="p-4">
+          <div class="font-semibold text-lg">Alpes suisses</div>
+          <div class="text-slate-300 text-sm">Verbier • Crans‑Montana • Zermatt – Chalet & ski‑in/out.</div>
+        </div>
+      </div>
+      <div class="card overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1518684079-3c830dcef090?q=80&w=1600&auto=format&fit=crop" alt="Côte d’Azur" class="w-full h-52 object-cover">
+        <div class="p-4">
+          <div class="font-semibold text-lg">Côte d’Azur</div>
+          <div class="text-slate-300 text-sm">Cannes • Antibes • Saint‑Tropez – Villas & vues mer.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section id="process" class="max-w-6xl mx-auto px-4 py-16 md:py-20">
+    <div class="grid md:grid-cols-2 gap-10 items-start">
+      <div>
+        <h2 class="text-3xl md:text-4xl font-bold">Notre méthode</h2>
+        <ol class="mt-6 space-y-4 text-slate-300 list-decimal list-inside">
+          <li><span class="font-semibold text-white">Audit & mise en scène</span> — visite, check‑list qualité, home staging.</li>
+          <li><span class="font-semibold text-white">Annonce premium</span> — photos pro, texte multilingue, diffusion multi‑OTA.</li>
+          <li><span class="font-semibold text-white">Pricing dynamique</span> — yield management & calendrier optimisé.</li>
+          <li><span class="font-semibold text-white">Opérations 5★</span> — check‑in VIP, ménage hôtelier, maintenance.</li>
+          <li><span class="font-semibold text-white">Reporting</span> — chiffres clés mensuels, recommandations, transparence.</li>
+        </ol>
+      </div>
+      <div class="card overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1523952578875-e9b05abdcf38?q=80&w=1600&auto=format&fit=crop" alt="Accueil VIP" class="w-full h-80 object-cover">
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section id="avis" class="max-w-6xl mx-auto px-4 py-16 md:py-20">
+    <div class="text-center mb-10">
+      <h2 class="text-3xl md:text-4xl font-bold">Ils témoignent</h2>
+      <p class="text-slate-300 mt-2">Des expériences réelles, publiées avec leur accord.</p>
+    </div>
+    <div class="grid md:grid-cols-2 gap-6">
+      <div class="card p-6">
+        <div class="flex items-center gap-1 text-yellow-400">★★★★★</div>
+        <p class="text-slate-200 mt-3">“+27% de revenus la 1ère saison, et zéro stress. L’équipe s’occupe de tout.”</p>
+        <div class="mt-4 font-semibold text-slate-100">Propriétaire — M. Rey</div>
+      </div>
+      <div class="card p-6">
+        <div class="flex items-center gap-1 text-yellow-400">★★★★★</div>
+        <p class="text-slate-200 mt-3">“Check‑in VIP et concierge réactif. Expérience digne d’un palace.”</p>
+        <div class="mt-4 font-semibold text-slate-100">Voyageuse — S. Martin</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="max-w-6xl mx-auto px-4 py-16 md:py-20">
+    <div class="grid md:grid-cols-2 gap-10">
+      <div>
+        <h2 class="text-3xl md:text-4xl font-bold">Contact & devis</h2>
+        <p class="text-slate-300 mt-3">Expliquez votre bien et vos objectifs. Réponse sous 24h.</p>
+        <div class="mt-6 space-y-3 text-slate-300">
+          <div class="flex items-center gap-2">📍 Chardonne, Suisse</div>
+          <div class="flex items-center gap-2">📞 +41 00 000 00 00</div>
+          <div class="flex items-center gap-2">✉️ contact@luxestay.ch</div>
+        </div>
+      </div>
+      <div class="card p-6 space-y-4">
+        <div class="grid md:grid-cols-2 gap-3">
+          <input class="input" placeholder="Votre nom">
+          <input class="input" type="email" placeholder="E‑mail">
+        </div>
+        <input class="input" placeholder="Téléphone">
+        <input class="input" placeholder="Type de bien (villa, chalet, appart)">
+        <textarea class="textarea" placeholder="Destination, capacité, période, objectifs de revenus…" rows="6"></textarea>
+        <button class="btn btn-primary rounded-2xl">Envoyer</button>
+        <p class="text-xs text-slate-400">Formulaire démo. Connexion e‑mail/CRM possible.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-white/10 py-10">
+    <div class="max-w-6xl mx-auto px-4 flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-slate-300">
+      <div class="flex items-center gap-2">
+        <span>© <span id="year"></span> LuxeStay Conciergerie</span>
+      </div>
+      <div class="flex items-center gap-6">
+        <a href="#" class="hover:underline">Mentions légales</a>
+        <a href="#" class="hover:underline">Confidentialité</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
